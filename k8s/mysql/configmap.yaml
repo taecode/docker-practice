@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mysql-config
+  namespace: docker-practice
+data:
+  MYSQL_DATABASE: tododb
